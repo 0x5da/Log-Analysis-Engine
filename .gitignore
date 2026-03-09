@@ -1,0 +1,14 @@
+*.log
+*.db
+*.sqlite
+*.gem
+Gemfile.lock
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+.bundle/
+vendor/
+results/
+exports/
